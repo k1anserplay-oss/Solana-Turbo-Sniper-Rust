@@ -1,0 +1,23 @@
+[package]
+name = "solana-turbo-sniper"
+version = "0.1.0"
+edition = "2021"
+authors = ["vovaklanser-arch"]
+description = "High-performance Solana transaction sniper using Rust and gRPC"
+
+[dependencies]
+tokio = { version = "1.37.0", features = ["full"] }
+tokio-tungstenite = { version = "0.21.0", features = ["native-tls"] }
+futures-util = "0.3.30"
+solana-client = "1.18.11"
+solana-sdk = "1.18.11"
+solana-transaction-status = "1.18.11"
+url = "2.5.0"
+dotenv = "0.15.0"
+env_logger = "0.11.3"
+log = "0.4.21"
+reqwest = { version = "0.12.3", features = ["json"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "1.0"
+anyhow = "1.0"
